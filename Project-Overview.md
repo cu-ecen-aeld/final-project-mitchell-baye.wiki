@@ -32,4 +32,4 @@ I am completing this project on my own
 
 ### Schedule Page
 ***
-Schedule Page linked here
+Schedule Page linked [here](https://github.com/users/mitchell-baye/projects/1/views/1)
