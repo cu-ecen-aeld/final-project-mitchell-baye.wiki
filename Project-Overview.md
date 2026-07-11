@@ -8,8 +8,9 @@ This project will incorporate yocto as the build system.
 
 ### Hardware Platform
 ***
-I will be using a Raspberry Pi 4 Model B as the main hardware platform. 
-
+I will be using a Raspberry Pi 4 Model B as the main hardware platform.
+[Product Page](https://www.amazon.com/dp/B07XTRK8D4?ref=ppx_yo2ov_dt_b_fed_asin_title)
+DFPlayer [Product Page](https://wiki.dfrobot.com/dfr0299/)
 ### Open Source Projects Used
 ***
 There are no plans to use an outside open source project beyond what has been used already from the yocto package.
