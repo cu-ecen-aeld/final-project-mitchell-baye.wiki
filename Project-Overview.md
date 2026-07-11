@@ -27,10 +27,18 @@ Using the DFPlayer, I will be incorporating GPIO communication between the kerne
 ***
 The plan is to rely on previous course content for the structure of the project. The AESDSocket assignments are expected to be a contributing factor in the final project.
 
+### Source Code Organization
+***
+Yocto Build repo <Link to be made>
+Application Drivers <Link to be made>
+
 ### Team Project Members
 ***
 I am completing this project on my own
 
 ### Schedule Page
 ***
-Schedule Page linked [here](https://github.com/users/mitchell-baye/projects/1/views/1)
+link here
+### Project Page
+***
+Project Page linked [here](https://github.com/users/mitchell-baye/projects/1/views/1)
