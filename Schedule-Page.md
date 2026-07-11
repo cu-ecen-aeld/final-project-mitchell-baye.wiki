@@ -16,12 +16,12 @@
 ***
 | Target Milestone | Status | Owner | Issue Link |
 | ---------------- | ------ | ----- | ---------- |
-| Sprint 1 | ❌ | Mitchell | Link here |
-| Sprint 1 | ❌ | Mitchell | Link here |
-| Sprint 1 | ❌ | Mitchell | Link here |
-| Sprint 2 | ❌ | Mitchell | Link here |
-| Sprint 2 | ❌ | Mitchell | Link here |
-| Sprint 2 | ❌ | Mitchell | Link here |
-| Sprint 3 | ❌ | Mitchell | Link here |
-| Sprint 3 | ❌ | Mitchell | Link here |
-| Sprint 3 | ❌ | Mitchell | Link here |
+| Sprint 1 | ❌ | Mitchell | [Link here](https://github.com/cu-ecen-aeld/final-project-mitchell-baye/issues/1) |
+| Sprint 1 | ❌ | Mitchell | [Link here](https://github.com/cu-ecen-aeld/final-project-mitchell-baye/issues/2) |
+| Sprint 1 | ❌ | Mitchell | [Link here](https://github.com/cu-ecen-aeld/final-project-mitchell-baye/issues/3) |
+| Sprint 2 | ❌ | Mitchell | [Link here](https://github.com/cu-ecen-aeld/final-project-mitchell-baye/issues/4) |
+| Sprint 2 | ❌ | Mitchell | [Link here](https://github.com/cu-ecen-aeld/final-project-mitchell-baye/issues/5) |
+| Sprint 2 | ❌ | Mitchell | [Link here](https://github.com/cu-ecen-aeld/final-project-mitchell-baye/issues/6) |
+| Sprint 3 | ❌ | Mitchell | [Link here](https://github.com/cu-ecen-aeld/final-project-mitchell-baye/issues/7) |
+| Sprint 3 | ❌ | Mitchell | [Link here](https://github.com/cu-ecen-aeld/final-project-mitchell-baye/issues/8) |
+| Sprint 3 | ❌ | Mitchell | [Link here](https://github.com/cu-ecen-aeld/final-project-mitchell-baye/issues/9) |
