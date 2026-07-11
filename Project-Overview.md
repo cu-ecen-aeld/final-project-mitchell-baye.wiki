@@ -39,7 +39,7 @@ I am completing this project on my own
 
 ### Schedule Page
 ***
-link here
+[Schedule Page](https://github.com/cu-ecen-aeld/final-project-mitchell-baye/wiki/Schedule-Page)
 ### Project Page
 ***
 Project Page linked [here](https://github.com/users/mitchell-baye/projects/1/views/1)
