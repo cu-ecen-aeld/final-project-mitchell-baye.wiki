@@ -3,6 +3,8 @@
 This project's goal is two fold; to incorporate what I have learned over the past number of weeks from these series of courses centered around the embedded yocto Linux build system, and to make a device that plays sounds of a fireplace for my wife and I's electric fireplace. At the completion of the project, I should have a simple raspberry pi system running a yocto installation that will be able to play, stop, skip, and change the volume remotely.
 
 ### Target Build System
+<img width="680" height="390" alt="dfplayer_rf_project_overview_no_host" src="https://github.com/user-attachments/assets/a1d5c452-4569-4f5d-a2b6-58af6d93828a" />
+
 ***
 This project will incorporate yocto as the build system.
 
