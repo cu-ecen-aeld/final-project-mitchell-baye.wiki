@@ -2,7 +2,7 @@
 This page provides an overview of Mitchell's AESD Final Project
 
 # Video Outline
-Insert Video Link here
+[Video Link](https://drive.google.com/file/d/1DSGbCZn34BdDuDVRFF6Kxk8I30Q2GDjt/view?usp=sharing)
 
 The video demonstrates
  - Setup of DFPlayer module
